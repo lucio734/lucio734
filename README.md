@@ -26,5 +26,5 @@
   "education": "Computer Science @ FECAP (Dec/2029)",
   "current_role": "IT Intern @ INSS",
   "background": "ERP, CRM, SAP ECC and Data Management (ex-General Motors)",
-  "languages": ["Portuguese (Native)", "English (Fluent)", "Spanish (Intermediate)", "Italian (Basic)", "French (Basic)"]
+  "languages": "Portuguese (Native)", "English (Fluent)", "Spanish (Intermediate)", "Italian (Basic)", "French (Basic)"
 }
