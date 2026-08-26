@@ -6,8 +6,6 @@
   </p>
 </div>
 
----
-
 ## About Me
 
 ```json
