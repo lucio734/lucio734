@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Lucio Vecchio Huminski de Carvalho</h1>
+  <h1>Lúcio Vecchio Huminski de Carvalho</h1>
   
   <br>
   
