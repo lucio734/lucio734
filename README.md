@@ -16,7 +16,7 @@
   "location": "Sao Paulo, SP, Brazil",
   "education": "Computer Science @ FECAP (Dec/2029)",
   "current_role": "IT Intern @ INSS",
-  "core_skills": ["AI Agents in Production", "Workflow Automation", "MCP (Model Context Protocol)", "ERP Systems", "Data Management"],
+  "core_skills": ["AI Agents in Production", "Workflow Automation", "MCP", "ERP Systems", "Data Management"],
   "tech_stack": ["Python", "TypeScript", "n8n", "Claude Code", "React", "Node.js", "PostgreSQL"],
   "languages": "Portuguese (Native)", "English (Fluent)", "Spanish (Intermediate)", "Italian (Basic)", "French (Basic)"
 }
