@@ -11,13 +11,13 @@
   <p><b>Software Engineer | IT Intern @ INSS | CS Student</b></p>
   
   <p>
-    <a href="https://github.com/YOUR_USERNAME_HERE" target="_blank">
+    <a href="https://github.com/lucio734" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+    <a href="https://www.linkedin.com/in/lucio-vecchio" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
-    <a href="mailto:YOUR_EMAIL@gmail.com">
+    <a href="mailto:luciovhc@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
   </p>
