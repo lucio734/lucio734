@@ -7,6 +7,10 @@ Building software, AI agents, workflow automation and data products.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucio-vecchio)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=luciovhc@gmail.com)
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cs,react,nextjs,nodejs,postgres,mysql,sqlite,docker,git,github&theme=dark&perline=14" alt="Tech stack" />
+</p>
+
 ## About
 
 I study Computer Science at FECAP and work as an IT intern at INSS, building corporate automation with Power Automate, Power Apps and SharePoint. I also have experience with data analysis, Power BI, Excel/VBA and enterprise systems such as Salesforce and SAP ECC.
@@ -47,6 +51,13 @@ Multiplatform ecosystem for physiotherapy clinics, with a Next.js/TypeScript adm
 - **Automation and enterprise:** Power Automate, Power Apps, SharePoint, Salesforce Service Cloud, SAP ECC, ServiceNow, n8n
 - **AI:** AI agents, MCP, workflow automation
 - **Tools:** Git, GitHub, Docker, Scrum/Kanban
+
+## GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lucio734&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucio734&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+</p>
 
 ## Languages
 
