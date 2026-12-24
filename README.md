@@ -35,7 +35,7 @@ Financial analytics platform developed at FECAP for CTI Global, comparing 1,200 
 - **Stack:** Python, Jupyter Notebook, Streamlit, pytest and UML
 - **Demo:** https://projeto6cti.streamlit.app/
 
-### [Maya RPG — Clinical Management Platform](https://github.com/Enzo-Minardi/MayaRPG-FECAP)
+### [Maya RPG — Clinical Management Platform](https://github.com/2026-1-NCC3/Projeto11)
 
 Multiplatform ecosystem for physiotherapy clinics, with a Next.js/TypeScript admin panel, native Android app in Java, REST API, offline-first SQLite persistence, background synchronization, PostgreSQL audit triggers and JWT authentication.
 
