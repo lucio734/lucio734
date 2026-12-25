@@ -8,7 +8,14 @@ Building software, AI agents, workflow automation and data products.
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=luciovhc@gmail.com)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cs,react,nextjs,nodejs,postgres,mysql,sqlite,docker,git,github&theme=dark&perline=14" alt="Tech stack" />
+  <img src="https://img.shields.io/badge/Python-2b2b2b?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-2b2b2b?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-2b2b2b?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-2b2b2b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-2b2b2b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Power_BI-2b2b2b?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Docker-2b2b2b?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-2b2b2b?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ## About
@@ -55,8 +62,8 @@ Multiplatform ecosystem for physiotherapy clinics, with a Next.js/TypeScript adm
 ## GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lucio734&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucio734&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lucio734&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&icon_color=9e9e9e&text_color=9e9e9e" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucio734&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=9e9e9e" alt="Most used languages" />
 </p>
 
 ## Languages
