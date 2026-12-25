@@ -1,16 +1,15 @@
-<div align="center">
+<h1 align="center">Lúcio Vecchio</h1>
 
-# Lúcio Vecchio
+<p align="center"><strong>Computer Science student at FECAP · IT Intern at INSS · São Paulo, Brazil</strong></p>
 
-**Computer Science student at FECAP · IT Intern at INSS · São Paulo, Brazil**
+<p align="center">Building software, AI agents, workflow automation and data products.</p>
 
-Building software, AI agents, workflow automation and data products.
+<p align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucio734?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucio-vecchio)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=luciovhc@gmail.com)
-
-</div>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-2b2b2b?style=flat-square&logo=python&logoColor=white" alt="Python" />
