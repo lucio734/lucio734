@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/React-2b2b2b?style=flat-square&logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-2b2b2b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-2b2b2b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Power_BI-2b2b2b?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Power_BI-2b2b2b?style=flat-square&logo=microsoftpowerbi&logoColor=white" alt="Power BI" />
   <img src="https://img.shields.io/badge/Docker-2b2b2b?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-2b2b2b?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
