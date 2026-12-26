@@ -47,11 +47,16 @@ Platform connecting deaf people with Libras interpreters for in-person appointme
 Financial analytics platform developed at FECAP for CTI Global, comparing 1,200 projected scenarios over 12 years with statistical analysis, financial indicators, regression, Monte Carlo simulations and an interactive dashboard.
 
 - **Stack:** Python, Jupyter Notebook, Streamlit, pytest and UML
+- **Deployment:** Streamlit Community Cloud
 - **Demo:** https://projeto6cti.streamlit.app/
 
 ### [Maya RPG — Clinical Management Platform](https://github.com/lucio734/Projeto11)
 
-Multiplatform ecosystem for physiotherapy clinics, with a Next.js/TypeScript admin panel, native Android app in Java, REST API, offline-first SQLite persistence, background synchronization, PostgreSQL audit triggers and JWT authentication.
+Multiplatform ecosystem for physiotherapy clinics, centralizing patient records, exercise prescriptions and daily check-ins between the physiotherapist's web panel and the patient's Android app.
+
+- **Stack:** Next.js, TypeScript, Java (Android), REST API, SQLite (offline-first), PostgreSQL and JWT authentication
+- **Deployment:** Vercel (web panel)
+- **Demo:** https://maya-rpg-web-three.vercel.app
 
 ## Tech stack
 
