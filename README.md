@@ -57,6 +57,7 @@ Multiplatform ecosystem for physiotherapy clinics, centralizing patient records,
 - **Stack:** Next.js, TypeScript, Java (Android), REST API, SQLite (offline-first), PostgreSQL and JWT authentication
 - **Deployment:** Vercel (web panel)
 - **Demo:** https://maya-rpg-web-three.vercel.app
+- **Android app (APK):** [Download](https://github.com/lucio734/Projeto11/blob/main/App%20Mobile/MayaRPG/app/build/outputs/apk/debug/app-debug.apk)
 
 ## Tech stack
 
